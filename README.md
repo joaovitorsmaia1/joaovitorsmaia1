@@ -9,7 +9,7 @@
   <a href="mailto:joaovitorsmaia1@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="https://mydeveloperpage-joao-vitors-projects-88677420.vercel.app" target="_blank">
+  <a href="https://joaomaia.app.br" target="_blank">
     <img src="https://img.shields.io/badge/Portf처lio-F7DF1E?style=for-the-badge&logo=react&logoColor=black" alt="Portf처lio">
   </a>
 <!--  <a href="https://[link-para-seu-blog-ou-medium]" target="_blank">
@@ -157,7 +157,7 @@ Estou sempre aberto a novas conex천es e discuss천es sobre tecnologia. Sinta-se �
 
 * **LinkedIn:** [https://www.linkedin.com/in/vitorsmaia](https://www.linkedin.com/in/vitorsmaia)
 * **Email:** [joaovitorsmaia1@gmail.com](mailto:joaovitorsmaia1@gmail.com)
-* **Portf처lio:** [https://mydeveloperpage-joao-vitors-projects-88677420.vercel.app](https://mydeveloperpage-joao-vitors-projects-88677420.vercel.app)
+* **Portf처lio:** [https://joaomaia.app.br](https://joaomaia.app.br)
 <!--
 * **Blog/Medium:** [https://[link-para-seu-blog-ou-medium]](https://[link-para-seu-blog-ou-medium])
 -->
