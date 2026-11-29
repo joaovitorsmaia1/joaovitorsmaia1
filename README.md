@@ -48,7 +48,6 @@ Meu primeiro emprego na área: sistemas internos em Laravel com Vue.js e Bootstr
 ## Alguns projetos públicos
 
 - [webhook-receiver](https://github.com/joaovitorsmaia1/webhook-receiver): servidor Node.js que recebe webhooks e valida a assinatura HMAC-SHA256 sobre o corpo bruto, com testes em Vitest.
-- [react-portfolio-admin](https://github.com/joaovitorsmaia1/react-portfolio-admin): portfólio com painel administrativo em Next.js, Supabase e Tailwind.
 - [loop-engineer](https://github.com/joaovitorsmaia1/loop-engineer): um framework que montei para tocar tarefas do Jira com agentes de IA em projetos de microsserviços.
 
 ## Formação
