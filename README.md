@@ -1,18 +1,18 @@
 ---
 
-# 🚀 **[Vitor Maia] - Desenvolvedor Web Fullstack & Mobile** 🚀
+# 🚀 **Vitor Maia - Desenvolvedor Web Fullstack & Mobile** 🚀
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vitorsmaia" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:[joaovitorsmaia1@gmail.com]">
+  <a href="mailto:joaovitorsmaia1@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-<!--   <a href="https://[seu-portfolio.com]" target="_blank">
+  <a href="https://mydeveloperpage-joao-vitors-projects-88677420.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfólio-F7DF1E?style=for-the-badge&logo=react&logoColor=black" alt="Portfólio">
   </a>
-  <a href="https://[link-para-seu-blog-ou-medium]" target="_blank">
+<!--  <a href="https://[link-para-seu-blog-ou-medium]" target="_blank">
     <img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=medium&logoColor=white" alt="Blog/Medium">
   </a> -->
 </p>
@@ -75,9 +75,9 @@ Desenvolvi um sistema completo de e-commerce B2B, com funcionalidades de catálo
 Uma visão geral das minhas atividades e contribuições no GitHub. Isso mostra consistência e engajamento com a comunidade, bem como minhas linguagens mais utilizadas.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[VitorSMaia]&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=[VitorSMaia]&theme=radical&hide_border=true" alt="Sequência de Contribuições" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[VitorSMaia]&layout=compact&theme=radical&hide_border=true" alt="Linguagens Mais Usadas" />
+  <img src="https://github-readme-stats.vercel.app/api?username=joaovitorsmaia1&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img src="https://streak-stats.demolab.com/?user=joaovitorsmaia1&theme=radical&hide_border=true" alt="Sequência de Contribuições" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaovitorsmaia1&layout=compact&theme=radical&hide_border=true" alt="Linguagens Mais Usadas" />
 </p>
 
 ---
@@ -155,10 +155,10 @@ Estou em busca de oportunidades desafiadoras onde possa aplicar minha experiênc
 
 Estou sempre aberto a novas conexões e discussões sobre tecnologia. Sinta-se à vontade para me contatar:
 
-* **LinkedIn:** [https://www.linkedin.com/in/[vitorsmaia]](https://www.linkedin.com/in/[vitorsmaia])
+* **LinkedIn:** [https://www.linkedin.com/in/vitorsmaia](https://www.linkedin.com/in/vitorsmaia)
 * **Email:** [joaovitorsmaia1@gmail.com](mailto:joaovitorsmaia1@gmail.com)
+* **Portfólio:** [https://mydeveloperpage-joao-vitors-projects-88677420.vercel.app](https://mydeveloperpage-joao-vitors-projects-88677420.vercel.app)
 <!--
-* **Portfólio:** [https://[seu-portfolio.com]](https://[seu-portfolio.com])
 * **Blog/Medium:** [https://[link-para-seu-blog-ou-medium]](https://[link-para-seu-blog-ou-medium])
 -->
 
