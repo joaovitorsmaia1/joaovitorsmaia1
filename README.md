@@ -1,165 +1,64 @@
----
+# Oi, eu sou o Vitor Maia
 
-# 🚀 **Vitor Maia - Desenvolvedor Web Fullstack & Mobile** 🚀
-
-<p align="center">
+<p>
+  <a href="https://joaomaia.app.br" target="_blank">
+    <img src="https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio">
+  </a>
   <a href="https://www.linkedin.com/in/vitorsmaia" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:joaovitorsmaia1@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="https://joaomaia.app.br" target="_blank">
-    <img src="https://img.shields.io/badge/Portfólio-F7DF1E?style=for-the-badge&logo=react&logoColor=black" alt="Portfólio">
-  </a>
-<!--  <a href="https://[link-para-seu-blog-ou-medium]" target="_blank">
-    <img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=medium&logoColor=white" alt="Blog/Medium">
-  </a> -->
 </p>
 
----
+Desenvolvedor full stack em São Paulo. Trabalho com software desde 2021, a maior parte do tempo com PHP e Laravel no back-end e, nos últimos anos, cada vez mais com TypeScript (Angular, Next.js e React Native).
 
-### Olá! 👋 Sou um desenvolvedor web e mobile **apaixonado por tecnologia** e com **experiência consolidada** na construção de aplicações robustas, escaláveis e com foco na experiência do usuário. Minha paixão me impulsiona a buscar constantemente novas tecnologias e aprimorar minhas habilidades para entregar soluções inovadoras e de alta qualidade.
+Gosto de pegar sistemas que já estão em produção e deixá-los mais rápidos, mais estáveis e mais fáceis de manter. Já trabalhei com viagens corporativas, energia solar, fintech e eventos de arte, e o que mais me prende em todos eles é entender a regra de negócio a fundo antes de escrever código.
 
----
+## O que estou fazendo agora
 
-## 🎯 **No que eu me destaco?**
+**Engenheiro de Software Full Stack na KODES Tech** (mai/2026 – atual)
+Trabalho no ecossistema Zupper, uma plataforma B2B de viagens corporativas. O dia a dia é PHP, Angular, TypeScript e Next.js num monorepo Nx, integrando APIs de voos, hotéis e pacotes. Meu foco tem sido performance de endpoints e estabilidade entre os vários serviços.
 
-Minha expertise abrange o ciclo completo de desenvolvimento, do backend ao frontend, e também em mobile, com um foco especial em:
+## Por onde passei
 
-* **Desenvolvimento Backend:** Construindo APIs eficientes e seguras com **Laravel** e **Node.js**, garantindo a performance e a integridade dos dados. Experiência com design de banco de dados (SQL), otimização de consultas e integração de serviços de terceiros.
-* **Desenvolvimento Frontend:** Criando interfaces de usuário intuitivas e responsivas utilizando **Tailwind CSS** para design ágil e **Alpine.js** para interatividade leve e performática. Domínio de JavaScript moderno e frameworks como React.
-* **Desenvolvimento Mobile:** Desenvolvendo aplicações nativas e multiplataforma com **Flutter**, entregando experiências ricas e performáticas para iOS e Android. Familiaridade com gerenciamento de estado, consumo de APIs e integração com funcionalidades do dispositivo.
-* **Arquitetura de Software:** Projetando soluções escaláveis e manuteníveis, utilizando princípios de Clean Architecture, DDD (Domain-Driven Design), Microserviços e Design Patterns. Foco em modularidade, testabilidade e resiliência.
-* **Boas Práticas de Código:** Escrevendo código limpo, testável e documentado, seguindo padrões de design, SOLID, e realizando code reviews. Experiência em desenvolvimento TDD (Test-Driven Development) e integração contínua (CI/CD).
-* **Metodologias Ágeis:** Experiência prática com Scrum e Kanban, contribuindo ativamente para sprints, cerimônias e melhoria contínua dos processos de desenvolvimento.
+**Desenvolvedor Full Stack na HDT** (jun/2025 – abr/2026)
+- Construí o motor de cálculo da REVO, um SaaS de energia solar que dimensiona sistemas fotovoltaicos a partir da geolocalização e acompanha o projeto da contratação até a montagem do kit.
+- Implementei a Conectepag, plataforma de financiamento que automatiza a análise de crédito dos projetos solares.
+- Integrei a API da Clicksign para assinatura digital de contratos, o que encurtou o fechamento de propostas.
+- Evoluí a arquitetura multi-tenant em Laravel, Livewire e Alpine.js e cuidei dos deploys na AWS.
 
----
+**Desenvolvedor Full Stack na SP-Arte** (jun/2023 – mai/2025)
+APIs em Laravel, interfaces com Tailwind e Alpine.js e participação no app em Flutter (geolocalização e notificações push), dentro de um time Scrum.
 
-## 💡 **Minhas Habilidades Técnicas**
+**Desenvolvedor Full Stack na Edmond Tech** (jan/2022 – abr/2024)
+Manutenção e refatoração de sistemas Laravel, com front-end em Alpine.js e Tailwind.
 
-| Categoria                | Tecnologias e Ferramentas                                                                                                           |
-| :----------------------- | :---------------------------------------------------------------------------------------------------------------------------------- |
-| **Linguagens de Programação** | PHP, JavaScript, TypeScript, Dart, Python.                                                            |
-| **Frameworks Backend** | Laravel, Node.js (Express).                                                                         |
-| **Frameworks Frontend** | Alpine.js, Tailwind CSS, React, Livewire                                                                                                                                             |
-| **Frameworks Mobile** | Flutter                                                                                                                             |
-| **Bancos de Dados** | MySQL, PostgreSQL                                                                                          |
-| **Ferramentas de Desenvolvimento** | Git, npm, Yarn, Composer, Webpack, Vite                                                          |
-| **Cloud & DevOps** | AWS (EC2, S3, RDS), Google Cloud Platform (Firebase), CI/CD (GitHub Actions) |
-| **Testes** | PHPUnit, Flutter Testing                                                                              |
-| **Outras Ferramentas** | Postman, Figma (uso básico para prototipagem/análise), Trello/Jira                                                          |
+**Desenvolvedor Full Stack na Wirelink Telecom** (jan/2021 – jan/2022)
+Meu primeiro emprego na área: sistemas internos em Laravel com Vue.js e Bootstrap.
 
----
-<!--
-## 💻 **Meus Projetos em Destaque**
+## Ferramentas do dia a dia
 
-Explore alguns dos meus projetos mais relevantes que demonstram minhas habilidades e paixão por criar soluções. Clique nos repositórios para ver o código, o `README.md` detalhado e, sempre que possível, um **deploy** da aplicação!
+- **Back-end:** PHP, Laravel, Livewire, Node.js, Python
+- **Front-end:** TypeScript, Angular, React, Next.js, Alpine.js, Tailwind
+- **Mobile:** React Native (Expo), Flutter
+- **Dados e infra:** MySQL, PostgreSQL, Supabase, Docker, AWS, GitHub Actions, Nx
 
-### **[Nome do Projeto 1 - Ex: Sistema de E-commerce B2B]**
+## Alguns projetos públicos
 
-[![Capa do Projeto 1](https://github.com/[seu-usuario]/[nome-do-repositorio-1]/raw/main/assets/capa-projeto-1.png)](https://github.com/[seu-usuario]/[nome-do-repositorio-1])
-*Substitua o link `raw/main/assets/capa-projeto-1.png` pela imagem real do seu projeto dentro do seu repositório.*
+- [webhook-receiver](https://github.com/joaovitorsmaia1/webhook-receiver): servidor Node.js que recebe webhooks e valida a assinatura HMAC-SHA256 sobre o corpo bruto, com testes em Vitest.
+- [react-portfolio-admin](https://github.com/joaovitorsmaia1/react-portfolio-admin): portfólio com painel administrativo em Next.js, Supabase e Tailwind.
+- [loop-engineer](https://github.com/joaovitorsmaia1/loop-engineer): um framework que montei para tocar tarefas do Jira com agentes de IA em projetos de microsserviços.
 
-Desenvolvi um sistema completo de e-commerce B2B, com funcionalidades de catálogo de produtos, carrinho de compras complexo, gestão de pedidos e integração com meios de pagamento. O foco foi na **performance** e na **escalabilidade** para atender a um grande volume de transações.
+## Formação
 
-* **Tecnologias:** Laravel (API RESTful), PHP, MySQL, Tailwind CSS, Alpine.js, [Outras bibliotecas/ferramentas chave].
-* **Principais Desafios/Soluções:** Otimização de consultas em banco de dados para grandes volumes de dados, implementação de caching com Redis, design responsivo complexo.
-* **Link do Projeto:** [https://github.com/[seu-usuario]/[nome-do-repositorio-1]](https://github.com/[seu-usuario]/[nome-do-repositorio-1])
-* **Ver Demo Online:** [https://[link-do-deploy-do-projeto-1].com](https://[link-do-deploy-do-projeto-1].com) (Se houver)
+Tecnologia em Análise e Desenvolvimento de Sistemas, Universidade Nove de Julho (2024 – 2025)
 
----
--->
-## 📈 **Minhas Estatísticas no GitHub**
+## Vamos conversar?
 
-Uma visão geral das minhas atividades e contribuições no GitHub. Isso mostra consistência e engajamento com a comunidade, bem como minhas linguagens mais utilizadas.
+Estou aberto a conversar sobre novas oportunidades, principalmente em times de produto que levam a qualidade do código a sério. Se quiser trocar uma ideia, me chame no [LinkedIn](https://www.linkedin.com/in/vitorsmaia) ou por [email](mailto:joaovitorsmaia1@gmail.com).
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=joaovitorsmaia1&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img src="https://streak-stats.demolab.com/?user=joaovitorsmaia1&theme=radical&hide_border=true" alt="Sequência de Contribuições" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaovitorsmaia1&layout=compact&theme=radical&hide_border=true" alt="Linguagens Mais Usadas" />
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaovitorsmaia1&layout=compact&hide_border=true&count_private=true" alt="Linguagens mais usadas" />
 </p>
-
----
-
-## 👨‍💻 **Experiência Profissional**
-
-### **Full Stack Developer** | SP-Arte
-**Jun/2023 – Atual** | São Paulo, São Paulo, Brasil
-
-* **Desenvolvimento Backend:** Desenvolvi e mantive APIs RESTful robustas usando **Laravel**, otimizando a performance e garantindo a integração de sistemas.
-* **Desenvolvimento Frontend:** Desenvolvi interfaces de usuário responsivas e interativas com **Tailwind CSS** e **Alpine.js**, melhorando a usabilidade e a satisfação do cliente.
-* **Desenvolvimento Mobile:** Colaborei no desenvolvimento de aplicações mobile com **Flutter**, implementando funcionalidades de geolocalização e notificações push para uma melhor experiência do usuário.
-* **Metodologias Ágeis:** Atuação ativa em times Scrum, participando de todas as cerimônias e contribuindo para a entrega contínua de valor.
-
-### **Full Stack Developer** | Edmond Tech
-**Jan/2022 – Abr/2024** | Barueri, São Paulo, Brasil
-
-* **Contribuição em Projetos:** Participei do desenvolvimento e manutenção de sistemas web, utilizando **Laravel**, com foco em refatoração de código.
-* **Frontend:** Atuei na implementação de interfaces com HTML, CSS e JavaScript, aplicando bibliotecas como **Alpine.js** e com **Tailwind CSS** para interatividade.
-
-### **Full Stack Developer** | Wirelink Telecom
-**Jan/2021 – Jan/2022** | Fortaze, Ceará, Brasil
-
-* **Contribuição em Projetos:** Participei do desenvolvimento e manutenção de sistemas web, utilizando **Laravel**, com foco em refatoração de código.
-* **Frontend:** Atuei na implementação de interfaces com HTML, CSS e JavaScript, aplicando bibliotecas como **Vuejs** e com **Bootstrap** para interatividade.
-
----
-
-## 🎓 **Educação**
-
-### **TECNOLOGIA EM ANÁLISE E DESENVOLVIMENTO DE SISTEMAS - EAD** | Universidade Nove de Julho
-**2024 – 2025**
-<!--
-* **[Opcional]:** Tese ou projeto de destaque: "[Título da sua tese ou projeto relevante]", com foco em [áreas de conhecimento].
-
-### **[Outro Curso/Pós-Graduação Relevante - Ex: Pós-Graduação em Desenvolvimento Mobile]** | [Nome da Instituição]
-**[Ano de Conclusão]**
-
-* **[Opcional]:** Foco do curso: Aprofundamento em [áreas específicas como arquitetura de apps, design de UX/UI para mobile].
-
----
-
-## 🏅 **Certificações**
-
-* **[Nome da Certificação - Ex: AWS Certified Developer - Associate]** - [Instituição Certificadora - Ex: Amazon Web Services] ([Link para a Certificação, se houver])
-* **[Nome da Certificação - Ex: Laravel Certified Developer]** - [Instituição Certificadora - Ex: Laravel Official] ([Link para a Certificação, se houver])
-* **[Nome da Certificação - Ex: Google Cloud - Associate Cloud Engineer]** - [Instituição Certificadora - Ex: Google Cloud] ([Link para a Certificação, se houver])
-
----
-
-## 📝 **Meus Artigos & Publicações (Opcional)**
-
-Se você escreve artigos em um blog, Medium, ou participa de alguma publicação, esta é uma ótima seção para mostrar seu conhecimento e paixão por compartilhar.
-
-* **[Título do Artigo 1 - Ex: Otimizando Performance em Laravel com Redis]** - [Link para o Artigo 1]
-* **[Título do Artigo 2 - Ex: Introdução ao Gerenciamento de Estado com Provider no Flutter]** - [Link para o Artigo 2]
-* **[Título do Artigo 3 - Ex: Desvendando o Alpine.js: Interatividade Simples para o Frontend]** - [Link para o Artigo 3]
-
----
-
-## 🗣️ **Idiomas**
-
-* **Português:** Nativo
-* **Inglês:** Fluente / Intermediário / Básico (Escolha o seu nível real)
--->
----
-
-## 🤝 **O que eu procuro?**
-
-Estou em busca de oportunidades desafiadoras onde possa aplicar minha experiência para **resolver problemas complexos**, **aprender novas tecnologias** e **colaborar com equipes de alto desempenho**. Tenho grande interesse em posições que valorizem a inovação, a autonomia, o crescimento profissional contínuo e que me permitam fazer a diferença com minhas habilidades em desenvolvimento Fullstack e Mobile.
-
----
-
-## 💬 **Vamos Conectar!**
-
-Estou sempre aberto a novas conexões e discussões sobre tecnologia. Sinta-se à vontade para me contatar:
-
-* **LinkedIn:** [https://www.linkedin.com/in/vitorsmaia](https://www.linkedin.com/in/vitorsmaia)
-* **Email:** [joaovitorsmaia1@gmail.com](mailto:joaovitorsmaia1@gmail.com)
-* **Portfólio:** [https://joaomaia.app.br](https://joaomaia.app.br)
-<!--
-* **Blog/Medium:** [https://[link-para-seu-blog-ou-medium]](https://[link-para-seu-blog-ou-medium])
--->
-
----
